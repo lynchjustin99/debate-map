@@ -33,7 +33,7 @@ export class MainState {
 
 	/* Mode used to turn the site into more internal crawler friendly(internal crawler is simply a crawler that we use to bake the site
 	into static html files), which can be used in JS disabled environment, better indexing */
-	@O internalCrawlerMode = false;
+	@O @ignore internalCrawlerMode = false;
 	@O analyticsEnabled = true;
 	@O blockMobXUnsubscribing = false;
 	@O blockCacheClearing = false;
